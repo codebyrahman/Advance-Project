@@ -1,0 +1,11 @@
+[01/06/2026] Added book: BOO! - Clean Code
+[01/06/2026] Added book: BOO2 - C++ Basics
+[01/06/2026] Registered member: MOO! - Ahme Ali
+[01/06/2026] Registered member: 324 - dgkm
+[01/06/2026] Added book: BOO1 - sdf
+[01/06/2026] Added book: MOO1 - df
+[01/06/2026] Registered member: M001 - sdf
+[01/06/2026] Added book: B001 - Clean Code
+[01/06/2026] Borrowed: Member M001 borrowed Book B001 due 15/06/2026
+[01/06/2026] Added book: B002 - C++
+[01/06/2026] Registered member: MOO2 - jame
